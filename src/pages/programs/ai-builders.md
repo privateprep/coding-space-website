@@ -53,8 +53,8 @@ pageBuilder:
         content: /experience-levels/ai-maker-lab/?class_location_ids[]=1
       - title: Park Slope
         content: /experience-levels/ai-maker-lab/?class_location_ids[]=3
-      - title: Online
-        content: /experience-levels/ai-maker-lab/?class_location_ids%5B%5D=10
+      - title: Long Island
+        content: /experience-levels/ai-maker-lab/?class_location_ids[]=18
   - type: textAndImageBlock
     buttons:
       bgColor: "#faf6ee"
