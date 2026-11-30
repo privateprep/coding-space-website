@@ -1,6 +1,6 @@
 ---
 templateKey: programs
-title: Spring 2027 Classes
+title: Spring Classes
 titleColor: "#264548"
 seo:
   title: Spring Coding Classes
@@ -50,18 +50,48 @@ pageBuilder:
       alt: Students learning to code
     mediaPosition: right
     mdContent: >-
-      ## Group Classes
+      ## Coding Classes for Ages 6-17
 
 
-      **Build Cutting-Edge Skills in a Supportive Learning Environment**\
+      **Build Cutting-Edge Skills and Long-Lasting Friendships in a Supportive & Challenging Learning Environment**\
 
       \
 
-      Our weekly after-school and Saturday classes in Manhattan, Brooklyn, Long Island, Westchester, and Online offer unique coding challenges in Scratch, JavaScript, Python, and more. Don't miss our signature project-based curriculum and small student-to-teacher ratio that promises personalized attention and individual growth. 
-
-
-      Teachers utilize the Socratic method to help students develop the power to solve problems, think critically, express themselves, and discover their innate potential.
+      Our weekly coding classes offer unique coding challenges in Scratch, JavaScript, Python, and more. Don't miss our signature project-based curriculum and 4:1 student-to-teacher ratio that promises customized learning and personalized attention. Teachers utilize the Socratic method to help students develop the power to solve problems, think critically, express themselves, and discover their innate potential.
     fgColor: "#264548"
+  - type: textAndImageBlock
+    buttons:
+      bgColor: "#faf6ee"
+      fgColor: "#9de2dd"
+      textColor: "#264548"
+    textColor: "#264548"
+    bgColor: "#faf6ee"
+    image:
+      image: /img/young-girl-learning-on-computer.jpeg
+      alt: AI Builders
+    mediaPosition: left
+    mdContent: >-
+      ## AI Builders
+
+
+      **From AI-Curious to AI-Competent**
+
+
+      Your child already uses AI. In AI Builders, they'll train their own image, sound, and text models, generate art and music, and vibe code a working website. Projects scale to each student's age and experience, and some go further into data and Python. Along the way, they learn why AI behaves the way it does and how to use it responsibly.
+
+
+      Grades 5-8 · Upper East Side, Park Slope & Online · No coding experience required
+
+
+      Graduates continue into AI Studios and can go on to compete as a team in MIT's AI for a Better World competition.
+    fgColor: "#264548"
+  - type: buttons
+    bgColor: "#faf6ee"
+    fgColor: "#eec11a"
+    textColor: "#ffffff"
+    list:
+      - title: Learn More
+        content: /programs/ai-builders/
   - type: textAndImageBlock
     buttons:
       bgColor: ""
@@ -71,7 +101,7 @@ pageBuilder:
         - title: Learn More
           content: /programs/private-lessons-and-small-groups
     textColor: "#264548"
-    bgColor: ""
+    bgColor: "#9de2dd"
     image:
       image: /img/slice-9-2-.png
       alt: Two students coding on a computer
@@ -84,14 +114,14 @@ pageBuilder:
 
 
       Looking for a way for your child to learn with friends from afar? Or get dedicated help from an instructor in a one-on-one setting? Our private lessons put you in the driver’s seat, allowing you to determine the schedule that best suits your needs and build a totally personalized class experience for your child.
-    fgColor: "#9de2dd"
+    fgColor: "#eec11a"
   - type: textOnly
     textAlign: center
-    bgColor: "#9de2dd"
+    bgColor: "#faf6ee"
     textColor: "#264548"
     mdContent: "## Looking for something else?"
   - type: buttons
-    bgColor: "#9de2dd"
+    bgColor: "#faf6ee"
     fgColor: "#eec11a"
     textColor: "#ffffff"
     list:
