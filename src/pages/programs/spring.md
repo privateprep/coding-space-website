@@ -1,6 +1,6 @@
 ---
 templateKey: programs
-title: Spring 2026 Classes
+title: Spring 2027 Classes
 titleColor: "#264548"
 seo:
   title: Spring Coding Classes
@@ -17,7 +17,7 @@ pageBuilder:
     bgColor: "#ffffff"
     textColor: "#264548"
     mdContent: >-
-      ### F﻿ebruary - June 2026
+      ### F﻿ebruary - June 2027
 
 
       #### Join Us This Spring
@@ -26,7 +26,7 @@ pageBuilder:
       We’re excited to welcome you to The Coding Space. Whether you’re joining us at one of our in-person locations or meeting up with classmates for virtual lessons, we’re looking forward to laughing, learning, and—of course—coding with you!
 
 
-      T﻿he spring semester starts February 2nd, but students are welcome to join at any time. Learn more about what we're offering this spring below.
+      T﻿he spring semester starts February 1st, but students are welcome to join at any time. Learn more about what we're offering this spring below.
   - type: textAndImageBlock
     buttons:
       bgColor: "#9de2dd"
