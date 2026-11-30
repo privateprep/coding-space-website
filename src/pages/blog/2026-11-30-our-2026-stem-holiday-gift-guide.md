@@ -95,7 +95,7 @@ pageBuilder:
       ## Makeblock mBot2
 
 
-      **For the future robotics engineer | Ages 8+**
+      *For the future robotics engineer | Ages 8+*
 
 
       Take coding beyond the screen with a robot kids can build and program themselves! With interactive sensors and support for block-based coding and Python, mBot2 encourages young engineers to explore robotics, automation, and artificial intelligence while tackling increasingly complex challenges.
