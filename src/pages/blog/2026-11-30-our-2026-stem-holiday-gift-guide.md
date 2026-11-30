@@ -92,17 +92,37 @@ pageBuilder:
     bgColor: "#faf6ee"
     textColor: "#264548"
     mdContent: >-
-      ## Trial Coding Class at The Coding Space, A Gift That Keeps On Giving
+      ## Makeblock mBot2
 
 
-      *Ages: 3-17*
+      **For the future robotics engineer | Ages 8+**
 
 
-      Gift a [trial coding class](/classes) at The Coding Space to your curious coder. Our coding classes bring students together each week to make progress on individual projects, dive into hands-on activities, and explore opportunities for self-expression. [The Coding Space](https://www.thecodingspace.com/) is the leading provider of coding education in NYC and has been recognized in Time Out, Nickelodeon, Good Morning America, and more.
+      Take coding beyond the screen with a robot kids can build and program themselves! With interactive sensors and support for block-based coding and Python, mBot2 encourages young engineers to explore robotics, automation, and artificial intelligence while tackling increasingly complex challenges.
+
+
+      [Shop Makeblock mBot2](https://www.makeblock.com/products/buy-mbot2)
   - type: textOnly
-    textAlign: center
-    bgColor: "#faf6ee"
+    textAlign: left
+    bgColor: "#9de2dd"
     textColor: "#264548"
+    mdContent: >-
+      ## A Coding Class at The Coding Space
+
+
+      *For the endlessly curious*
+
+
+      Give an experience that lasts beyond the holiday season! At The Coding Space, kids turn their passions into projects, build intellectual confidence, and develop the skills to become independent, creative problem-solvers.
+
+
+      Whether they're dreaming up their first video game, designing a website, or exploring artificial intelligence, our classes give young coders the space to discover what they're capable of creating.
+
+
+      [Explore Our Coding Classes](/classes)
+
+
+      Happy holidays from all of us at The Coding Space! Here's to another year of big ideas, exciting discoveries, and endless possibilities.
 tags:
   - Holidays
 ---
