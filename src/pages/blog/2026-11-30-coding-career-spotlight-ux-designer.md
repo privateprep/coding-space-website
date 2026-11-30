@@ -49,4 +49,4 @@ JavaScript brings digital experiences to life through interactive features and d
 
 Learning to code also encourages the same creative problem-solving, experimentation, and iterative thinking that make great UX designers. Every time a young coder designs a game, builds a website, or improves a project based on feedback, they're practicing skills that can translate into the world of UX design.
 
-Stay tuned for more posts in our Coding Career Spotlight series. From game development to data science to UX design, coding can open the door to countless creative possibilities. Ready to design a better digital world? Start your journey today.
+Stay tuned for more posts in our Coding Career Spotlight series. From game development to data science to UX design, coding can open the door to countless creative possibilities. Ready to design a better digital world? [Start your journey today](/classes).
