@@ -8,8 +8,7 @@ seo:
     anywhere. Book a trial class.
 banner:
   removalDate: 2026-10-27T17:06:29.067Z
-  mdContent: J﻿oin us for a special Code or Treat event on Sunday, Oct 25! [Learn
-    More](/programs/calendar/)
+  mdContent: ""
 hero:
   heading: Where kids learn to think critically
   subheading: >+
