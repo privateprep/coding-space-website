@@ -77,7 +77,10 @@ pageBuilder:
       **From AI-Curious to AI-Competent**
 
 
-      Your child already uses AI. In AI Builders, they'll train their own image, sound, and text models, generate art and music, and vibe code a working website. Projects scale to each student's age and experience, and some go further into data and Python. Along the way, they learn why AI behaves the way it does and how to use it responsibly.
+      Your child already uses AI, but do they know how it works and how to use it as a creative tool?
+
+
+      In AI Builders, students will train their own image, sound, and text models, generate art and music, and vibe code a working website. Projects scale to each student's age and experience, and some go further into data and Python. Along the way, they learn why AI behaves the way it does and how to use it responsibly.
 
 
       Grades 5-8 · Upper East Side, Park Slope & Online · No coding experience required
