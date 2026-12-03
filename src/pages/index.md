@@ -19,8 +19,8 @@ hero:
     fgColor: "#f6c924"
     textColor: "#264548"
     list:
-      - title: Fall Classes
-        content: /programs/fall/
+      - title: Spring Classes
+        content: /programs/spring/
       - title: Holiday Camps
         content: /experience-levels/school-holiday-mini-camps/
 mainpitch:
