@@ -123,6 +123,65 @@ pageBuilder:
 
 
       Happy holidays from all of us at The Coding Space! Here's to another year of big ideas, exciting discoveries, and endless possibilities.
+  - type: textOnly
+    textAlign: center
+    bgColor: "#faf6ee"
+    textColor: "#264548"
+    mdContent: >-
+      ## Snap Circuits Jr. SC-100
+
+
+      **For the kid who takes everything apart**\
+
+      **Ages 8+**
+
+
+      \
+
+       Every part snaps into place, so there’s no soldering and no tools. Kids can build more than 100 projects, including AM radios, doorbells, flying saucers and alarms. It’s a fun first look at how the electronics inside their gadgets actually work.
+
+
+      \
+
+      [Shop](https://www.homesciencetools.com/product/snap-circuits-jr-100-electronics-kit/)
+  - type: textOnly
+    textAlign: center
+    bgColor: "#9de2dd"
+    textColor: "#264548"
+    mdContent: >-
+      ## Clixo Rainbow Pack
+
+
+      ###### Ages 4+
+
+
+      ###### For the creative builders
+
+
+      Clixo pieces are flat, bendy shapes with magnets in the edges. Kids snap them together and fold them into 3D creations like animals, crowns, spinning tops, and even things they can wear. The 42-piece Rainbow Pack comes with three spinning pieces that let builds move. There’s no instruction booklet to follow, so kids practice spatial reasoning and design thinking just by playing. The pieces are light and stack flat, so you can take them anywhere.\
+
+      [Shop](https://clixo.com/collections/exclusive-offer-lp-wheel-creator-copy/products/super-rainbow?is-sale=true)
+  - type: textOnly
+    textAlign: center
+    bgColor: "#faf6ee"
+    textColor: "#264548"
+    mdContent: >-
+      ## Turing Tumble
+
+
+      **For the logic lovers** \
+
+      **Ages 8 to adults**
+
+
+      \
+
+      Kids build their own mechanical computers powered by marbles, no screens needed. The 60 puzzles are woven into a comic story where each one helps a space engineer named Alia get rescued from a forgotten planet. If your kid loved Gravity Maze, this is a good next step: same marbles, but now they’re learning how a computer thinks.
+
+
+      \
+
+      [Shop](https://store.upperstory.com/products/turing-tumble/)
 tags:
   - Holidays
 ---
